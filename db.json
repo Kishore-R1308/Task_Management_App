@@ -1,0 +1,128 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@app.com",
+      "password": "password",
+      "role": "admin",
+      "name": "Admin"
+    },
+    {
+      "id": "2",
+      "email": "user1@app.com",
+      "password": "password",
+      "role": "user",
+      "name": "User 1"
+    },
+    {
+      "id": "3",
+      "email": "user2@app.com",
+      "password": "password",
+      "role": "user",
+      "name": "User 2"
+    },
+    {
+      "id": "4",
+      "email": "user3@app.com",
+      "password": "password",
+      "role": "user",
+      "name": "User 3"
+    },
+    {
+      "id": "5",
+      "email": "user4@app.com",
+      "password": "password",
+      "role": "user",
+      "name": "User 4"
+    },
+    {
+      "id": "6",
+      "email": "user5@app.com",
+      "password": "password",
+      "role": "user",
+      "name": "User 5"
+    },
+    {
+      "id": "1770960101028",
+      "email": "kishore2003@gmail.com",
+      "password": "12345678",
+      "name": "kishore",
+      "role": "user"
+    },
+    {
+      "id": "1770961352699",
+      "email": "tiru@gmsil.com",
+      "password": "123456",
+      "name": "tiru",
+      "role": "user"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "task": "Project intro",
+      "description": "Create a dashbord",
+      "start": "14:27",
+      "end": "17:34",
+      "total": "3.12 Hr",
+      "createdBy": "user1@app.com",
+      "creatorName": "User 1",
+      "date": "2026-02-10"
+    },
+    {
+      "id": "2",
+      "task": "cloud computing",
+      "description": "Hypervisor, AWS intro",
+      "start": "17:26",
+      "end": "20:30",
+      "total": "3.07 Hr",
+      "createdBy": "user2@app.com",
+      "creatorName": "User 2",
+      "date": "2026-02-11"
+    },
+    {
+      "id": "3",
+      "task": "Two maters are handle",
+      "description": "musmade vs. jarhad cross complete",
+      "start": "12:27",
+      "end": "13:10",
+      "total": "0.72 Hr",
+      "createdBy": "user1@app.com",
+      "creatorName": "User 1",
+      "date": "2026-02-11"
+    },
+    {
+      "id": "4",
+      "task": "HTML",
+      "description": "what is html, syntax, html structure",
+      "start": "13:00",
+      "end": "15:00",
+      "total": "2.00 Hr",
+      "createdBy": "user1@app.com",
+      "creatorName": "User 1",
+      "date": "2026-02-11"
+    },
+    {
+      "id": "5",
+      "task": "Java",
+      "description": "wrapper classes",
+      "start": "11:25",
+      "end": "15:30",
+      "total": "4.08 Hr",
+      "createdBy": "user3@app.com",
+      "creatorName": "User 3",
+      "date": "2026-02-11"
+    },
+    {
+      "id": "1770960126563",
+      "task": "hh",
+      "description": "hh",
+      "start": "10:51",
+      "end": "10:52",
+      "total": "0.02 Hr",
+      "createdBy": "kishore2003@gmail.com",
+      "creatorName": "kishore",
+      "date": "2026-02-13"
+    }
+  ]
+}
